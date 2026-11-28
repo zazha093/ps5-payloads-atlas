@@ -354,6 +354,17 @@
       "source": "https://github.com/itsblurf/poords4"
     },
     {
+      "name": "PrefBar",
+      "filename": "Prefbar_V0.3.1.elf",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
+      "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
+      "version": "v0.3.1",
+      "category": "Tools",
+      "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
+      "last_update": "2026-11-24 23:02:32 UTC+8",
+      "source": "https://github.com/x1nons/prefbar"
+    },
+    {
       "name": "ps-patch-system",
       "filename": "patch-bundle-orbis.elf",
       "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-orbis.elf",
@@ -486,6 +497,17 @@
       "source": "https://github.com/kerrdec97/ps5-date-time-sync"
     },
     {
+      "name": "ps5-disk-space-analyzer",
+      "filename": "disk-space-analyzer-v1.0.0.elf",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.0/disk-space-analyzer-v1.0.0.elf",
+      "description": "Storage usage by folder, game and file; delete, move, export report",
+      "version": "v1.0.0",
+      "category": "Tools",
+      "checksum": "235a59bc4599ca6410c02c5d82f33b762bca9697d1ab16d8eb3bae8937f9e10f",
+      "last_update": "2026-11-28 21:50:33 UTC+8",
+      "source": "https://github.com/igorwojda/ps5-disk-space-analyzer"
+    },
+    {
       "name": "ps5-dump-forge",
       "filename": "ps5-dump-forge-0.6.0-ps5.elf",
       "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.0/ps5-dump-forge-0.6.0-ps5.elf",
@@ -519,6 +541,17 @@
       "source": "https://github.com/owendswang/ps5-fan-control"
     },
     {
+      "name": "ps5-homeassistant",
+      "filename": "ps5-homeassistant.elf",
+      "url": "https://github.com/Marice/ps5-homeassistant/releases/download/v0.3.0/ps5-homeassistant.elf",
+      "description": "Makes your PS5 a Home Assistant device over MQTT: sensors, notifications, controls",
+      "version": "v0.3.0",
+      "category": "Tools",
+      "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
+      "last_update": "2026-10-23 18:00:14 UTC+8",
+      "source": "https://github.com/marice/ps5-homeassistant"
+    },
+    {
       "name": "ps5-linux-loader",
       "filename": "ps5-linux-loader.elf",
       "url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf",
@@ -531,14 +564,25 @@
     },
     {
       "name": "ps5-payload-manager",
-      "filename": "pldmgr_v0.6.3.elf",
-      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.3/pldmgr_v0.6.3.elf",
+      "filename": "pldmgr_v0.6.4.elf",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
-      "version": "v0.6.3",
+      "version": "v0.6.4",
       "category": "Tools",
-      "checksum": "2a42054fd9725e1d9595ff4add95abc30e5b49446fcdcb96c06775a376a841c4",
-      "last_update": "2026-10-19 21:42:55 UTC+8",
+      "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528",
+      "last_update": "2026-11-29 04:14:22 UTC+8",
       "source": "https://github.com/itsplk/ps5-payload-manager"
+    },
+    {
+      "name": "ps5-smbd",
+      "filename": "ps5-smbd.elf",
+      "url": "https://github.com/Marice/ps5-smbd/releases/download/v0.3.0/ps5-smbd.elf",
+      "description": "SMB (Windows file sharing) server for /data and /mnt; login ps5/ps5",
+      "version": "v0.3.0",
+      "category": "Tools",
+      "checksum": "577ae81e1e6214d74934b7de39a19bd515f30bf76cb0958233092b5d6dfa8dff",
+      "last_update": "2026-11-01 03:42:13 UTC+8",
+      "source": "https://github.com/marice/ps5-smbd"
     },
     {
       "name": "ps5-syslang",
@@ -575,13 +619,13 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-13.0.1.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.1/ps5upload-13.0.1.elf",
+      "filename": "ps5upload-13.0.4.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.4/ps5upload-13.0.4.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v13.0.1",
+      "version": "v13.0.4",
       "category": "Backup",
-      "checksum": "7f052f795af19eb0bd2548d84c0bf3f56661e8b728877bf2aeb30fbd5e486410",
-      "last_update": "2026-11-28 22:20:49 UTC+8",
+      "checksum": "219663b0a24e9a48965c7dcc26aeaac52cd3c89d2ef22614c2cf05e5afa1a9f7",
+      "last_update": "2026-11-29 06:06:14 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
