@@ -509,24 +509,24 @@
     },
     {
       "name": "ps5-disk-space-analyzer",
-      "filename": "disk-space-analyzer-v1.0.1.elf",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.1/disk-space-analyzer-v1.0.1.elf",
+      "filename": "disk-space-analyzer-v1.1.0.elf",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.1.0/disk-space-analyzer-v1.1.0.elf",
       "description": "Storage usage by folder, game and file; delete, move, export report",
-      "version": "v1.0.1",
+      "version": "v1.1.0",
       "category": "Tools",
-      "checksum": "c83c85963b798f0a1a5d8774e732c02cabc1f5cb5855b285c08d585f290ac037",
-      "last_update": "2026-11-29 08:20:10 UTC+8",
+      "checksum": "56737e4b1cf0008b484f1470f7fae6ffe2e45169ebd9bb070cdeacd39f1df510",
+      "last_update": "2026-11-29 23:09:35 UTC+8",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer"
     },
     {
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.6.0-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.0/ps5-dump-forge-0.6.0-ps5.elf",
+      "filename": "ps5-dump-forge-0.6.1-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
       "description": "A toolkit for working with PS5 game dumps",
-      "version": "v0.6.0",
+      "version": "v0.6.1",
       "category": "Backup",
-      "checksum": "420265c626d517ed433ecf360092dc28e1061fd0ac29346de488c41cde3ac0d2",
-      "last_update": "2026-11-27 00:25:55 UTC+8",
+      "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac",
+      "last_update": "2026-11-29 20:24:33 UTC+8",
       "source": "https://github.com/quer3q/ps5-dump-forge"
     },
     {
@@ -620,12 +620,12 @@
     {
       "name": "PS5Save",
       "filename": "backup.elf",
-      "url": "https://github.com/heni0xyz/PS5Save/releases/download/v3/backup.elf",
+      "url": "https://github.com/heni0xyz/PS5Save/releases/download/v4/backup.elf",
       "description": "USB save backup utility for jailbroken PS5’s",
-      "version": "v3",
+      "version": "v4",
       "category": "Backup",
-      "checksum": "06897d7fb166c37329e6ac6c8904225abba03e847a5f705bf2c93963b1402794",
-      "last_update": "2026-11-15 08:18:47 UTC+8",
+      "checksum": "4ad1d8c60e62a0a8a1e55c5241116e9b5a6e7e14f7989e7fa3b62ef862e0e844",
+      "last_update": "2026-11-29 22:59:46 UTC+8",
       "source": "https://github.com/heni0xyz/ps5save"
     },
     {
