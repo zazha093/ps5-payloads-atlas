@@ -233,6 +233,17 @@
       "source": "https://github.com/echostretch/kstuff-lite"
     },
     {
+      "name": "kstuff-ng",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+      "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
+      "version": "v1.00",
+      "category": "Kernel",
+      "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
+      "last_update": "2026-11-30 10:19:34 UTC+8",
+      "source": "https://github.com/echostretch/kstuff-ng"
+    },
+    {
       "name": "Kylin Core",
       "filename": "kylin-core.elf",
       "url": "https://github.com/aydencharles/kylin-core-release/releases/download/v2.0.0-community-lite/kylin-core.elf",
@@ -421,13 +432,13 @@
     },
     {
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.3.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.0/PS5_Cooling_System_Center_v2.3.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.3.2.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.2/PS5_Cooling_System_Center_v2.3.2.elf",
       "description": "Fan control, temperature monitoring and system center with a web UI.",
-      "version": "v2.3.0",
+      "version": "v2.3.2",
       "category": "Tools",
-      "checksum": "ab2d2c8532fce7093bf161c46a432e72ef85c0fe2fe956621b40dd2ba7e5ac07",
-      "last_update": "2026-12-01 02:38:39 UTC+8",
+      "checksum": "d8fbe751cc6820065d39092c019622d7a92c89e5a5c4e54f003f28dedf269140",
+      "last_update": "2026-12-01 21:42:59 UTC+8",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro"
     },
     {
@@ -607,6 +618,17 @@
       "source": "https://github.com/owendswang/ps5-syslang"
     },
     {
+      "name": "ps5-web-browser-fullscreen",
+      "filename": "web-browser-fullscreen-v0.1b.elf",
+      "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.1b/web-browser-fullscreen-v0.1b.elf",
+      "description": "Make PS5 web browser opens in fullscreen mode",
+      "version": "v0.1b",
+      "category": "Tools",
+      "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
+      "last_update": "2026-11-10 15:54:49 UTC+8",
+      "source": "https://github.com/owendswang/ps5-web-browser-fullscreen"
+    },
+    {
       "name": "ps5debug-NG",
       "filename": "ps5debug-NG_v1.3.3.elf",
       "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf",
@@ -630,13 +652,13 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-13.0.14.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.14/ps5upload-13.0.14.elf",
+      "filename": "ps5upload-13.0.16.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.16/ps5upload-13.0.16.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v13.0.14",
+      "version": "v13.0.16",
       "category": "Backup",
-      "checksum": "2cff3426e0704df8697ef8f6bd43d933b3483ac8af0f2fd4bfb505d98dce1251",
-      "last_update": "2026-12-01 04:30:28 UTC+8",
+      "checksum": "c3c02d7333969781eacd3415d4e404ed37048c32818f54fd4dbef690f752bd60",
+      "last_update": "2026-12-01 12:42:45 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
