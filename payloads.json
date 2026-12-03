@@ -145,6 +145,28 @@
       "source": "https://github.com/drakmor/ftpsrv"
     },
     {
+      "name": "Garlic SaveMgr for PS5",
+      "filename": "garlic-savemgr.elf",
+      "url": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/download/v2.0.2/garlic-savemgr.elf",
+      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
+      "version": "v2.0.2",
+      "category": "Backup",
+      "checksum": "",
+      "last_update": "2026-11-27 12:33:49 UTC+8",
+      "source": "https://git.etawen.dev/earthonion/garlic-savemgr"
+    },
+    {
+      "name": "Garlic Worker",
+      "filename": "garlic-worker-ps5.elf",
+      "url": "https://git.etawen.dev/earthonion/garlic-worker/releases/download/v1.6.6/garlic-worker-ps5.elf",
+      "description": "Background worker that drains the community save-decryption queue from garlicsaves.com. Handles both PS4 and PS5 saves natively. Opt-in: connects to garlicsaves.com.",
+      "version": "v1.6.6",
+      "category": "Backup",
+      "checksum": "",
+      "last_update": "2026-11-19 00:36:59 UTC+8",
+      "source": "https://git.etawen.dev/earthonion/garlic-worker"
+    },
+    {
       "name": "gdbsrv-ps5",
       "filename": "gdbsrv-ps5.elf",
       "url": "https://github.com/ps5-payload-dev/gdbsrv/releases/download/v0.9/gdbsrv-ps5.elf",
@@ -288,14 +310,25 @@
       "source": "https://github.com/gasb07/neoenabler"
     },
     {
+      "name": "NP Fake Signin",
+      "filename": "np-fake-signin-ps5.elf",
+      "url": "https://git.etawen.dev/earthonion/np-fake-signin/releases/download/v1.4/np-fake-signin-ps5.elf",
+      "description": "ELF payload for PS4/PS5 that fakes PSN sign-in for the foreground user by writing NP files and patching registry/ShellCore state.",
+      "version": "v1.4",
+      "category": "Tools",
+      "checksum": "",
+      "last_update": "2026-10-02 08:58:43 UTC+8",
+      "source": "https://git.etawen.dev/earthonion/np-fake-signin"
+    },
+    {
       "name": "onionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v0.9.0/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
       "description": "OnionHEN is a homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN. It prepares the system, injects a Toolbox into the home screen, and adds cheats, in-game overlays, payload management, and background services.",
-      "version": "v0.9.0",
+      "version": "v1.0.0-beta2",
       "category": "Tools",
-      "checksum": "1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212",
-      "last_update": "2026-10-15 15:42:25 UTC+8",
+      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
+      "last_update": "2026-12-03 22:07:32 UTC+8",
       "source": "https://github.com/aydencharles/onionhen"
     },
     {
@@ -399,13 +432,13 @@
     },
     {
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.3.2.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.3.2/PS5_Cooling_System_Center_v2.3.2.elf",
+      "filename": "PS5_Cooling_System_Center_v2.4.1.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.4.1/PS5_Cooling_System_Center_v2.4.1.elf",
       "description": "Fan control, temperature monitoring and system center with a web UI.",
-      "version": "v2.3.2",
+      "version": "v2.4.1",
       "category": "Tools",
-      "checksum": "d8fbe751cc6820065d39092c019622d7a92c89e5a5c4e54f003f28dedf269140",
-      "last_update": "2026-12-01 21:42:59 UTC+8",
+      "checksum": "23da37585cd4a94cb085b7092f204d0f55c530ffbb7e79129d28b5c9e8b29a21",
+      "last_update": "2026-12-03 23:27:08 UTC+8",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro"
     },
     {
@@ -432,13 +465,13 @@
     },
     {
       "name": "PS5 Tailscale",
-      "filename": "tailscale-0.7.5.elf",
-      "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.5/tailscale-0.7.5.elf",
+      "filename": "tailscale-0.7.6.elf",
+      "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
       "description": "Tailscale for jailbroken PS5: reach the console over your tailnet and stream to it with Moonlight/Sunshine (unofficial)",
-      "version": "v0.7.5",
+      "version": "v0.7.6",
       "category": "Tools",
-      "checksum": "4a3ee8758115d16875eecc8b89443746097f55362e9fef2fae9c6392814efb5e",
-      "last_update": "2026-11-19 21:00:20 UTC+8",
+      "checksum": "00bfee616f4969ed8dbbb456c43111a3ceac4929148da42130498dbe3de1f66a",
+      "last_update": "2026-12-03 04:53:23 UTC+8",
       "source": "https://github.com/holdmysocks/ps5-tailscale"
     },
     {
@@ -487,13 +520,13 @@
     },
     {
       "name": "ps5-disk-space-analyzer",
-      "filename": "disk-space-analyzer-v1.5.0.elf",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.5.0/disk-space-analyzer-v1.5.0.elf",
+      "filename": "disk-space-analyzer-v1.6.1.elf",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.1/disk-space-analyzer-v1.6.1.elf",
       "description": "Storage usage by folder, game and file; delete, move, export report",
-      "version": "v1.5.0",
+      "version": "v1.6.1",
       "category": "Tools",
-      "checksum": "598f4c36eba6e45340aca3f4e86be3874f40b8c79a2452946ee85b3e476c295b",
-      "last_update": "2026-12-02 08:20:40 UTC+8",
+      "checksum": "08ca66537d11b4141693eb94cd131f5f3b11df11fd22052126ca51e2a6591865",
+      "last_update": "2026-12-03 16:36:49 UTC+8",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer"
     },
     {
@@ -619,13 +652,13 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-13.0.19.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.19/ps5upload-13.0.19.elf",
+      "filename": "ps5upload-13.0.22.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/ps5upload-13.0.22.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v13.0.19",
+      "version": "v13.0.22",
       "category": "Backup",
-      "checksum": "8d36bc44c8c3b2306f7fea18c3ff2ef8579d1dfe2ed907cf134cac63b27ca7e4",
-      "last_update": "2026-12-02 15:51:30 UTC+8",
+      "checksum": "834b5c2d94eca9d38857a42d5d869de43b77f940e3672df3e2846af3f9642e99",
+      "last_update": "2026-12-03 15:51:01 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -724,18 +757,6 @@
     },
     {
       "url": "https://git.earthonion.com/soniciso/sonicloader",
-      "reason": "no release with .elf/.bin asset, or repo unreachable"
-    },
-    {
-      "url": "https://git.etawen.dev/earthonion/garlic-savemgr",
-      "reason": "no release with .elf/.bin asset, or repo unreachable"
-    },
-    {
-      "url": "https://git.etawen.dev/earthonion/garlic-worker",
-      "reason": "no release with .elf/.bin asset, or repo unreachable"
-    },
-    {
-      "url": "https://git.etawen.dev/earthonion/np-fake-signin",
       "reason": "no release with .elf/.bin asset, or repo unreachable"
     },
     {
