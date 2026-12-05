@@ -432,13 +432,13 @@
     },
     {
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.5.3.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.3/PS5_Cooling_System_Center_v2.5.3.elf",
+      "filename": "PS5_Cooling_System_Center_v2.6.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/PS5_Cooling_System_Center_v2.6.0.elf",
       "description": "Fan control, temperature monitoring and system center with a web UI.",
-      "version": "v2.5.3",
+      "version": "v2.6.0",
       "category": "Tools",
-      "checksum": "c361a8a5f618da2d9954ab649dc961d89fdae175806f3f30f770526161e35295",
-      "last_update": "2026-12-04 18:57:24 UTC+8",
+      "checksum": "ff96e6417f29904b0d6b84486010180705a8a70f25d7e9452fffdbb513efa289",
+      "last_update": "2026-12-06 04:18:58 UTC+8",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro"
     },
     {
@@ -531,13 +531,13 @@
     },
     {
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.6.1-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
+      "filename": "ps5-dump-forge-0.6.2-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
       "description": "A toolkit for working with PS5 game dumps",
-      "version": "v0.6.1",
+      "version": "v0.6.2",
       "category": "Backup",
-      "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac",
-      "last_update": "2026-11-29 20:24:33 UTC+8",
+      "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
+      "last_update": "2026-12-05 21:57:38 UTC+8",
       "source": "https://github.com/quer3q/ps5-dump-forge"
     },
     {
@@ -652,13 +652,13 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-13.1.5.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.5/ps5upload-13.1.5.elf",
+      "filename": "ps5upload-13.1.7.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/ps5upload-13.1.7.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v13.1.5",
+      "version": "v13.1.7",
       "category": "Backup",
-      "checksum": "fed8845dacad5b96bcc78873916844b0f3f0449dc109821888d5f50077540411",
-      "last_update": "2026-12-05 14:51:48 UTC+8",
+      "checksum": "b8d29139a03fba5c811c8bd429b449f42dcc55b858a4d62824133cceb11319de",
+      "last_update": "2026-12-06 03:57:54 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
