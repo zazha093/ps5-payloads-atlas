@@ -652,13 +652,13 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-13.1.7.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/ps5upload-13.1.7.elf",
+      "filename": "ps5upload-13.1.8.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/ps5upload-13.1.8.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v13.1.7",
+      "version": "v13.1.8",
       "category": "Backup",
-      "checksum": "b8d29139a03fba5c811c8bd429b449f42dcc55b858a4d62824133cceb11319de",
-      "last_update": "2026-12-06 03:57:54 UTC+8",
+      "checksum": "c763621f2e606c2a5e93da3611bfe71459d17342d24064e2db060e3d320756b4",
+      "last_update": "2026-12-06 09:47:56 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
