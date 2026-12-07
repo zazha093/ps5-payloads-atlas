@@ -145,17 +145,6 @@
       "source": "https://github.com/drakmor/ftpsrv"
     },
     {
-      "name": "Garlic Worker",
-      "filename": "garlic-worker-ps5.elf",
-      "url": "https://git.etawen.dev/earthonion/garlic-worker/releases/download/v1.6.6/garlic-worker-ps5.elf",
-      "description": "Background worker that drains the community save-decryption queue from garlicsaves.com. Handles both PS4 and PS5 saves natively. Opt-in: connects to garlicsaves.com.",
-      "version": "v1.6.6",
-      "category": "Backup",
-      "checksum": "",
-      "last_update": "2026-11-19 00:36:59 UTC+8",
-      "source": "https://git.etawen.dev/earthonion/garlic-worker"
-    },
-    {
       "name": "gdbsrv-ps5",
       "filename": "gdbsrv-ps5.elf",
       "url": "https://github.com/ps5-payload-dev/gdbsrv/releases/download/v0.9/gdbsrv-ps5.elf",
@@ -233,17 +222,6 @@
       "source": "https://github.com/echostretch/kstuff-ng"
     },
     {
-      "name": "Kylin Core",
-      "filename": "kylin-core.elf",
-      "url": "https://github.com/aydencharles/kylin-core-release/releases/download/v2.0.0-community-lite/kylin-core.elf",
-      "description": "Game cheat trainer for jailbroken PS5. Apply in-game cheats and modifications to running titles; community-lite build distributed as a single payload.",
-      "version": "v2.0.0-community-lite",
-      "category": "Tools",
-      "checksum": "7f5245f2db67b131c6f9e991b731117c2c730923a9dd65a2d82b36f2e2b91545",
-      "last_update": "2026-10-01 21:29:25 UTC+8",
-      "source": "https://github.com/aydencharles/kylin-core-release"
-    },
-    {
       "name": "Lapy JB Daemon",
       "filename": "lapy_jb_daemon-v1.2.elf",
       "url": "https://github.com/itsPLK/PS5-Lapy-JB-Daemon/releases/download/v1.2/lapy_jb_daemon-v1.2.elf",
@@ -299,25 +277,14 @@
       "source": "https://github.com/gasb07/neoenabler"
     },
     {
-      "name": "NP Fake Signin",
-      "filename": "np-fake-signin-ps5.elf",
-      "url": "https://git.etawen.dev/earthonion/np-fake-signin/releases/download/v1.4/np-fake-signin-ps5.elf",
-      "description": "ELF payload for PS4/PS5 that fakes PSN sign-in for the foreground user by writing NP files and patching registry/ShellCore state.",
-      "version": "v1.4",
-      "category": "Tools",
-      "checksum": "",
-      "last_update": "2026-10-02 08:58:43 UTC+8",
-      "source": "https://git.etawen.dev/earthonion/np-fake-signin"
-    },
-    {
       "name": "onionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
       "description": "OnionHEN is a homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN. It prepares the system, injects a Toolbox into the home screen, and adds cheats, in-game overlays, payload management, and background services.",
-      "version": "v1.0.0-beta2",
+      "version": "v1.0.0-beta3",
       "category": "Tools",
-      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
-      "last_update": "2026-12-03 22:07:32 UTC+8",
+      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
+      "last_update": "2026-12-07 13:02:28 UTC+8",
       "source": "https://github.com/aydencharles/onionhen"
     },
     {
@@ -476,13 +443,13 @@
     },
     {
       "name": "PS5 Web File Manager",
-      "filename": "web-file-mgr-v1.15.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/web-file-mgr-v1.15.elf",
+      "filename": "web-file-mgr-v1.15b.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/web-file-mgr-v1.15b.elf",
       "description": "Web-based file manager for jailbroken PS5. Serves a browser UI over HTTP so you can browse, transfer, and manage files on the console's internal storage from any device on the LAN.",
-      "version": "v1.15",
+      "version": "v1.15b",
       "category": "Files",
-      "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
-      "last_update": "2026-11-26 22:19:41 UTC+8",
+      "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5",
+      "last_update": "2026-12-07 12:59:34 UTC+8",
       "source": "https://github.com/owendswang/ps5-web-file-manager"
     },
     {
@@ -641,13 +608,13 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-13.1.11.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/ps5upload-13.1.11.elf",
+      "filename": "ps5upload-13.1.13.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/ps5upload-13.1.13.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v13.1.11",
+      "version": "v13.1.13",
       "category": "Backup",
-      "checksum": "b307046fce2688a8d81cf86d76e3034e421360aa706b305350103f517a5383ec",
-      "last_update": "2026-12-07 09:13:15 UTC+8",
+      "checksum": "03e8486fa9b3ad736d1553d0b5393f75dca20cdf9891d386fee8e773d7021e81",
+      "last_update": "2026-12-07 20:35:11 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -753,7 +720,19 @@
       "reason": "no release with .elf/.bin asset, or repo unreachable"
     },
     {
+      "url": "https://git.etawen.dev/earthonion/garlic-worker",
+      "reason": "no release with .elf/.bin asset, or repo unreachable"
+    },
+    {
+      "url": "https://git.etawen.dev/earthonion/np-fake-signin",
+      "reason": "no release with .elf/.bin asset, or repo unreachable"
+    },
+    {
       "url": "https://github.com/almhtar/ghostpad",
+      "reason": "no release with .elf/.bin asset, or repo unreachable"
+    },
+    {
+      "url": "https://github.com/aydencharles/kylin-core-release",
       "reason": "no release with .elf/.bin asset, or repo unreachable"
     },
     {
