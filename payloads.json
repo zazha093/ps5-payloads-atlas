@@ -290,13 +290,24 @@
     {
       "name": "NeoEnabler",
       "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/0.7.0/neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.0/neo-manager.elf",
       "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-      "version": "0.7.0",
+      "version": "v0.8.0",
       "category": "Tools",
-      "checksum": "4195e02fa9f1d3d6ecacdf37149db1ba4ba3e6261d6a10d47d3c92b56ce9d4c6",
-      "last_update": "2026-11-16 18:20:02 UTC+8",
+      "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
+      "last_update": "2026-12-08 13:39:14 UTC+8",
       "source": "https://github.com/gasb07/neoenabler"
+    },
+    {
+      "name": "NP Fake Signin",
+      "filename": "np-fake-signin-ps5.elf",
+      "url": "https://git.etawen.dev/earthonion/np-fake-signin/releases/download/v1.4/np-fake-signin-ps5.elf",
+      "description": "ELF payload for PS4/PS5 that fakes PSN sign-in for the foreground user by writing NP files and patching registry/ShellCore state.",
+      "version": "v1.4",
+      "category": "Tools",
+      "checksum": "",
+      "last_update": "2026-10-02 08:58:43 UTC+8",
+      "source": "https://git.etawen.dev/earthonion/np-fake-signin"
     },
     {
       "name": "onionHEN",
@@ -367,12 +378,12 @@
     {
       "name": "ps-patch-system",
       "filename": "patch-bundle-orbis.elf",
-      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-orbis.elf",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/48007192576/patch-bundle-orbis.elf",
       "description": "App patching system",
-      "version": "38108724867",
+      "version": "48007192576",
       "category": "Tools",
-      "checksum": "de316e305dc64d658817718912d3b9e35d922f2922a8ae1e10379711acbdea6a",
-      "last_update": "2026-10-11 11:33:58 UTC+8",
+      "checksum": "50fd2ab0fa7a627683815758f0dc038ccfa1e440aa79e5fde762d197d8033780",
+      "last_update": "2026-12-08 15:05:21 UTC+8",
       "source": "https://github.com/illusionyy/ps-patch-system"
     },
     {
@@ -630,13 +641,13 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-13.1.16.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.16/ps5upload-13.1.16.elf",
+      "filename": "ps5upload-13.1.18.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.18/ps5upload-13.1.18.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v13.1.16",
+      "version": "v13.1.18",
       "category": "Backup",
-      "checksum": "209362502fe3dc85ba5c64d83be0e75310b3bbab1b2b3fdf97a9f859eb6b5454",
-      "last_update": "2026-12-08 11:56:01 UTC+8",
+      "checksum": "3a6380953e4b81642b08e9886f658ba76ebd34c88d408c1f262b52e36b85dfe5",
+      "last_update": "2026-12-08 21:34:08 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
@@ -750,10 +761,6 @@
     },
     {
       "url": "https://git.etawen.dev/earthonion/garlic-worker",
-      "reason": "no release with .elf/.bin asset, or repo unreachable"
-    },
-    {
-      "url": "https://git.etawen.dev/earthonion/np-fake-signin",
       "reason": "no release with .elf/.bin asset, or repo unreachable"
     },
     {
