@@ -323,12 +323,12 @@
     {
       "name": "onionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta5/OnionHEN.elf",
       "description": "OnionHEN is a homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN. It prepares the system, injects a Toolbox into the home screen, and adds cheats, in-game overlays, payload management, and background services.",
-      "version": "v1.0.0-beta4",
+      "version": "v1.0.0-beta5",
       "category": "Tools",
-      "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
-      "last_update": "2026-12-09 22:58:16 UTC+8",
+      "checksum": "ee7335fc41cffdcd7702f0db141aaaba7c51fab96a1e485f6ec4f063e8bfa051",
+      "last_update": "2026-12-10 23:59:28 UTC+8",
       "source": "https://github.com/aydencharles/onionhen"
     },
     {
@@ -432,13 +432,13 @@
     },
     {
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.8.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/PS5_Cooling_System_Center_v2.8.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.10.2.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.10.2/PS5_Cooling_System_Center_v2.10.2.elf",
       "description": "Fan control, temperature monitoring and system center with a web UI.",
-      "version": "v2.8.0",
+      "version": "v2.10.2",
       "category": "Tools",
-      "checksum": "9f75cae02fa7cc7bd481d18151eaae02775c379abc7558b5df87b4ffde697ef7",
-      "last_update": "2026-12-09 03:05:15 UTC+8",
+      "checksum": "c88d6110f2ccfa769a86e41585509b02d9025fbba734ccadc3470d8d173cbb0e",
+      "last_update": "2026-12-11 07:22:04 UTC+8",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro"
     },
     {
@@ -608,13 +608,13 @@
     },
     {
       "name": "ps5-syslang",
-      "filename": "syslang-ar-v0.3.elf",
-      "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-ar-v0.3.elf",
+      "filename": "syslang-ar-v0.4.elf",
+      "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.4/syslang-ar-v0.4.elf",
       "description": "ShellUI language-switching payload for changing the PS5 system language, including on region-locked consoles.",
-      "version": "v0.3",
+      "version": "v0.4",
       "category": "Tools",
-      "checksum": "71293a7c3eb22dff1dc63ac83aea92e03f66af18ccb48bda17229d58fa1de38c",
-      "last_update": "2026-10-19 00:22:59 UTC+8",
+      "checksum": "52e95d8a0bd52ed7b126c687634a6212eef8d625d5c948fa79e26ad570299442",
+      "last_update": "2026-12-10 22:31:26 UTC+8",
       "source": "https://github.com/owendswang/ps5-syslang"
     },
     {
@@ -652,13 +652,13 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-13.1.23.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.23/ps5upload-13.1.23.elf",
+      "filename": "ps5upload-13.1.27.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/ps5upload-13.1.27.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v13.1.23",
+      "version": "v13.1.27",
       "category": "Backup",
-      "checksum": "f599a2449969132ee32eb136e426d5384ce092738c3658ccb30f7916fc52c398",
-      "last_update": "2026-12-10 12:13:32 UTC+8",
+      "checksum": "080b6aa80d0a91f62d89cf92fe3a076f39a5d739e3021de680c967a012307138",
+      "last_update": "2026-12-11 12:34:18 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
