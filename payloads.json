@@ -201,13 +201,13 @@
     },
     {
       "name": "HearBridge PS5",
-      "filename": "HearBridge-1.4.4.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.4/HearBridge-1.4.4.elf",
+      "filename": "HearBridge-1.4.5.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.5/HearBridge-1.4.5.elf",
       "description": "Bluetooth A2DP audio bridge for PS5 homebrew",
-      "version": "v1.4.4",
+      "version": "v1.4.5",
       "category": "Tools",
-      "checksum": "25ae2e73a2ec0627c4d45f61a5f7c420fe688cbb4a7de2cf4167764d95d0f3d8",
-      "last_update": "2026-12-07 01:04:11 UTC+8",
+      "checksum": "b27618d078207db57d6187261184453da0228079158db1081e97ee1404e01fb6",
+      "last_update": "2026-12-12 03:46:07 UTC+8",
       "source": "https://github.com/x-f1reball-x/hearbridge-ps5"
     },
     {
@@ -323,12 +323,12 @@
     {
       "name": "onionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta5/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta6/OnionHEN.elf",
       "description": "OnionHEN is a homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN. It prepares the system, injects a Toolbox into the home screen, and adds cheats, in-game overlays, payload management, and background services.",
-      "version": "v1.0.0-beta5",
+      "version": "v1.0.0-beta6",
       "category": "Tools",
-      "checksum": "ee7335fc41cffdcd7702f0db141aaaba7c51fab96a1e485f6ec4f063e8bfa051",
-      "last_update": "2026-12-10 23:59:28 UTC+8",
+      "checksum": "59df71ea09c878cd881c64ab727c57894ae02f50ca1dab1652df52c8dde0c4b8",
+      "last_update": "2026-12-11 20:51:20 UTC+8",
       "source": "https://github.com/aydencharles/onionhen"
     },
     {
@@ -432,13 +432,13 @@
     },
     {
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.10.2.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.10.2/PS5_Cooling_System_Center_v2.10.2.elf",
+      "filename": "PS5_Cooling_System_Center_v2.12.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.12.0/PS5_Cooling_System_Center_v2.12.0.elf",
       "description": "Fan control, temperature monitoring and system center with a web UI.",
-      "version": "v2.10.2",
+      "version": "v2.12.0",
       "category": "Tools",
-      "checksum": "c88d6110f2ccfa769a86e41585509b02d9025fbba734ccadc3470d8d173cbb0e",
-      "last_update": "2026-12-11 07:22:04 UTC+8",
+      "checksum": "919c284aa9973578d3fc2e59231af1d94e5417f1c1b67f4a1da96bc6ff51219f",
+      "last_update": "2026-12-12 04:38:34 UTC+8",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro"
     },
     {
@@ -652,13 +652,13 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-13.1.27.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/ps5upload-13.1.27.elf",
+      "filename": "ps5upload-13.1.30.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.30/ps5upload-13.1.30.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v13.1.27",
+      "version": "v13.1.30",
       "category": "Backup",
-      "checksum": "080b6aa80d0a91f62d89cf92fe3a076f39a5d739e3021de680c967a012307138",
-      "last_update": "2026-12-11 12:34:18 UTC+8",
+      "checksum": "5d2c72b9836bdceb65e86429e10a50d2b416b1f2d1fb65ae54cc04dd2451dc41",
+      "last_update": "2026-12-12 03:37:17 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
