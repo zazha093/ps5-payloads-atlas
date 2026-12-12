@@ -201,13 +201,13 @@
     },
     {
       "name": "HearBridge PS5",
-      "filename": "HearBridge-1.4.5.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.5/HearBridge-1.4.5.elf",
+      "filename": "HearBridge-1.5.0.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.0/HearBridge-1.5.0.elf",
       "description": "Bluetooth A2DP audio bridge for PS5 homebrew",
-      "version": "v1.4.5",
+      "version": "v1.5.0",
       "category": "Tools",
-      "checksum": "b27618d078207db57d6187261184453da0228079158db1081e97ee1404e01fb6",
-      "last_update": "2026-12-12 03:46:07 UTC+8",
+      "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
+      "last_update": "2026-12-12 13:05:25 UTC+8",
       "source": "https://github.com/x-f1reball-x/hearbridge-ps5"
     },
     {
@@ -432,13 +432,13 @@
     },
     {
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.12.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.12.0/PS5_Cooling_System_Center_v2.12.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.13.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/PS5_Cooling_System_Center_v2.13.0.elf",
       "description": "Fan control, temperature monitoring and system center with a web UI.",
-      "version": "v2.12.0",
+      "version": "v2.13.0",
       "category": "Tools",
-      "checksum": "919c284aa9973578d3fc2e59231af1d94e5417f1c1b67f4a1da96bc6ff51219f",
-      "last_update": "2026-12-12 04:38:34 UTC+8",
+      "checksum": "1911b07223f2e2c2366b566165b82b5563e2c4966ef490dd041cae088b7183c1",
+      "last_update": "2026-12-12 18:18:09 UTC+8",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro"
     },
     {
@@ -531,13 +531,13 @@
     },
     {
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.6.3-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.3/ps5-dump-forge-0.6.3-ps5.elf",
+      "filename": "ps5-dump-forge-0.6.4-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.4/ps5-dump-forge-0.6.4-ps5.elf",
       "description": "A toolkit for working with PS5 game dumps",
-      "version": "v0.6.3",
+      "version": "v0.6.4",
       "category": "Backup",
-      "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
-      "last_update": "2026-12-09 22:33:40 UTC+8",
+      "checksum": "033ae5e174f536ca416ab74c3bd0142d80bcc275fe9f128eaaf5c0a166795883",
+      "last_update": "2026-12-12 20:48:06 UTC+8",
       "source": "https://github.com/quer3q/ps5-dump-forge"
     },
     {
@@ -652,13 +652,13 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-13.1.30.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.30/ps5upload-13.1.30.elf",
+      "filename": "ps5upload-13.1.32.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.32/ps5upload-13.1.32.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v13.1.30",
+      "version": "v13.1.32",
       "category": "Backup",
-      "checksum": "5d2c72b9836bdceb65e86429e10a50d2b416b1f2d1fb65ae54cc04dd2451dc41",
-      "last_update": "2026-12-12 03:37:17 UTC+8",
+      "checksum": "efcd80b3fc799fafa6bea7a96969e843a08c37db096bad4feb2352f4e5f46956",
+      "last_update": "2026-12-12 19:28:21 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
