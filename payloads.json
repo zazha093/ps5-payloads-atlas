@@ -156,6 +156,17 @@
       "source": "https://git.etawen.dev/earthonion/garlic-savemgr"
     },
     {
+      "name": "Garlic Worker",
+      "filename": "garlic-worker-ps5.elf",
+      "url": "https://git.etawen.dev/earthonion/garlic-worker/releases/download/v1.6.6/garlic-worker-ps5.elf",
+      "description": "Background worker that drains the community save-decryption queue from garlicsaves.com. Handles both PS4 and PS5 saves natively. Opt-in: connects to garlicsaves.com.",
+      "version": "v1.6.6",
+      "category": "Backup",
+      "checksum": "",
+      "last_update": "2026-11-19 00:36:59 UTC+8",
+      "source": "https://git.etawen.dev/earthonion/garlic-worker"
+    },
+    {
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr.elf",
       "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.4/garlic-savemgr.elf",
@@ -421,13 +432,13 @@
     },
     {
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.13.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/PS5_Cooling_System_Center_v2.13.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.14.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.14.0/PS5_Cooling_System_Center_v2.14.0.elf",
       "description": "Fan control, temperature monitoring and system center with a web UI.",
-      "version": "v2.13.0",
+      "version": "v2.14.0",
       "category": "Tools",
-      "checksum": "1911b07223f2e2c2366b566165b82b5563e2c4966ef490dd041cae088b7183c1",
-      "last_update": "2026-12-12 18:18:09 UTC+8",
+      "checksum": "8c87ef8eaade2df5c5e3f8304fc672d846715c9e0d1fdf24c101465a20133a78",
+      "last_update": "2026-12-15 01:53:17 UTC+8",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro"
     },
     {
@@ -757,10 +768,6 @@
     },
     {
       "url": "https://git.earthonion.com/soniciso/sonicloader",
-      "reason": "no release with .elf/.bin asset, or repo unreachable"
-    },
-    {
-      "url": "https://git.etawen.dev/earthonion/garlic-worker",
       "reason": "no release with .elf/.bin asset, or repo unreachable"
     },
     {
