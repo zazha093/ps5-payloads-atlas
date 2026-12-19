@@ -169,12 +169,12 @@
     {
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr.elf",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.6/garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf",
       "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-      "version": "v2.0.6",
+      "version": "v2.0.8",
       "category": "Backup",
-      "checksum": "1b1ecbace7762c0e5b11ff0b9bd6160c13bb62cea2dd2962c40d25d35fe8b647",
-      "last_update": "2026-12-17 21:38:19 UTC+8",
+      "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
+      "last_update": "2026-12-19 20:36:54 UTC+8",
       "source": "https://github.com/earthonion/garlic-savemgr"
     },
     {
@@ -432,13 +432,13 @@
     },
     {
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.14.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.14.0/PS5_Cooling_System_Center_v2.14.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.15.1.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.1/PS5_Cooling_System_Center_v2.15.1.elf",
       "description": "Fan control, temperature monitoring and system center with a web UI.",
-      "version": "v2.14.0",
+      "version": "v2.15.1",
       "category": "Tools",
-      "checksum": "8c87ef8eaade2df5c5e3f8304fc672d846715c9e0d1fdf24c101465a20133a78",
-      "last_update": "2026-12-15 01:53:17 UTC+8",
+      "checksum": "1e4f41893535e7e33f553519b985874822a82027a169949cdb5b921ce1baaf07",
+      "last_update": "2026-12-19 23:37:42 UTC+8",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro"
     },
     {
