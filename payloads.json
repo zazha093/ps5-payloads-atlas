@@ -37,12 +37,12 @@
     {
       "name": "BFpilot",
       "filename": "bfpilot.elf",
-      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.4/bfpilot.elf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/bfpilot.elf",
       "description": "Web-based PS5 file manager serving a browser interface on port 5905 for browsing and managing console files.",
-      "version": "v0.4.4",
+      "version": "v0.5.0",
       "category": "Files",
-      "checksum": "5a8237630260026ad054d71fbbe661e433ac9ffa2cb4eea2785769c1eb7ee1c1",
-      "last_update": "2026-08-12 02:08:09 UTC+8",
+      "checksum": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd",
+      "last_update": "2026-12-20 06:53:39 UTC+8",
       "source": "https://github.com/itsblurf/bfpilot"
     },
     {
@@ -367,12 +367,12 @@
     {
       "name": "PoorDS4",
       "filename": "PoorDS4.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4.elf",
       "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
-      "version": "v0.2.0",
+      "version": "v0.3.0",
       "category": "Tools",
-      "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c",
-      "last_update": "2026-10-21 10:59:15 UTC+8",
+      "checksum": "713ccc43852b30c9b4022b82cad0c13a1abf0802c8b8079f0df9687392a2c194",
+      "last_update": "2026-12-20 08:09:56 UTC+8",
       "source": "https://github.com/itsblurf/poords4"
     },
     {
@@ -432,13 +432,13 @@
     },
     {
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.15.1.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.1/PS5_Cooling_System_Center_v2.15.1.elf",
+      "filename": "PS5_Cooling_System_Center_v2.15.2.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.2/PS5_Cooling_System_Center_v2.15.2.elf",
       "description": "Fan control, temperature monitoring and system center with a web UI.",
-      "version": "v2.15.1",
+      "version": "v2.15.2",
       "category": "Tools",
-      "checksum": "1e4f41893535e7e33f553519b985874822a82027a169949cdb5b921ce1baaf07",
-      "last_update": "2026-12-19 23:37:42 UTC+8",
+      "checksum": "5d39358b46468dd1b7a84134bcc6b00f28dddb7feae0f111ac9384bf2d8565fe",
+      "last_update": "2026-12-20 05:25:17 UTC+8",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro"
     },
     {
@@ -652,13 +652,13 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-13.1.45.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/ps5upload-13.1.45.elf",
+      "filename": "ps5upload-13.1.47.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.47/ps5upload-13.1.47.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v13.1.45",
+      "version": "v13.1.47",
       "category": "Backup",
-      "checksum": "4d97df6fd17574ffb8fc233d68a2e8d05b510b2cf4a2664be535dba6b6c80a0d",
-      "last_update": "2026-12-19 16:23:50 UTC+8",
+      "checksum": "4fbe7a1003aa3ab14192e77e98a607c8eb273365be7b12283be9dc4d59c85b31",
+      "last_update": "2026-12-20 11:18:26 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
