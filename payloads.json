@@ -37,12 +37,12 @@
     {
       "name": "BFpilot",
       "filename": "bfpilot.elf",
-      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/bfpilot.elf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf",
       "description": "Web-based PS5 file manager serving a browser interface on port 5905 for browsing and managing console files.",
-      "version": "v0.5.0",
+      "version": "v0.5.1",
       "category": "Files",
-      "checksum": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd",
-      "last_update": "2026-12-20 06:53:39 UTC+8",
+      "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
+      "last_update": "2026-12-22 04:58:41 UTC+8",
       "source": "https://github.com/itsblurf/bfpilot"
     },
     {
