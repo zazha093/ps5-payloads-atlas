@@ -201,13 +201,13 @@
     },
     {
       "name": "HearBridge PS5",
-      "filename": "HearBridge-1.5.0.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.0/HearBridge-1.5.0.elf",
+      "filename": "HearBridge-1.5.1.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
       "description": "Bluetooth A2DP audio bridge for PS5 homebrew",
-      "version": "v1.5.0",
+      "version": "v1.5.1",
       "category": "Tools",
-      "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
-      "last_update": "2026-12-12 13:05:25 UTC+8",
+      "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
+      "last_update": "2026-12-21 22:48:11 UTC+8",
       "source": "https://github.com/x-f1reball-x/hearbridge-ps5"
     },
     {
@@ -323,12 +323,12 @@
     {
       "name": "onionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta10/OnionHEN.elf",
       "description": "OnionHEN is a homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN. It prepares the system, injects a Toolbox into the home screen, and adds cheats, in-game overlays, payload management, and background services.",
-      "version": "v1.0.0-beta9",
+      "version": "v1.0.0-beta10",
       "category": "Tools",
-      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
-      "last_update": "2026-12-17 13:01:09 UTC+8",
+      "checksum": "5da49a32c9b555e075834224e10ef788bf6b8fb0978ddb7dac501795b2b0f44b",
+      "last_update": "2026-12-21 22:26:10 UTC+8",
       "source": "https://github.com/aydencharles/onionhen"
     },
     {
@@ -652,13 +652,13 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-13.1.51.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/ps5upload-13.1.51.elf",
+      "filename": "ps5upload-13.1.52.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/ps5upload-13.1.52.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v13.1.51",
+      "version": "v13.1.52",
       "category": "Backup",
-      "checksum": "b4ee479aac07c7e63f2f93eaf9fe6609d17cefbedcf6ef86db7e66eca46c5da6",
-      "last_update": "2026-12-21 10:01:07 UTC+8",
+      "checksum": "b74b1db8ea0a1e552be121f445d06a8a377c1fd7f2afd6572154e17b28893d0f",
+      "last_update": "2026-12-21 15:40:50 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
