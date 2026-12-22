@@ -531,13 +531,13 @@
     },
     {
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.7.0-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
+      "filename": "ps5-dump-forge-0.7.1-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf",
       "description": "A toolkit for working with PS5 game dumps",
-      "version": "v0.7.0",
+      "version": "v0.7.1",
       "category": "Backup",
-      "checksum": "f7d33b34ae368b5b9b5d4ab778d300d9230d6e62fcf9ae53e2c76bac6f547824",
-      "last_update": "2026-12-19 16:14:02 UTC+8",
+      "checksum": "c9147264f53b60c573c457e646c23573969280680a481a0cb7dfce1ef904a632",
+      "last_update": "2026-12-22 23:15:32 UTC+8",
       "source": "https://github.com/quer3q/ps5-dump-forge"
     },
     {
@@ -608,13 +608,13 @@
     },
     {
       "name": "ps5-syslang",
-      "filename": "syslang-ar-v0.3.elf",
-      "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-ar-v0.3.elf",
+      "filename": "syslang-ar-v0.3b.elf",
+      "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3b/syslang-ar-v0.3b.elf",
       "description": "ShellUI language-switching payload for changing the PS5 system language, including on region-locked consoles.",
-      "version": "v0.3",
+      "version": "v0.3b",
       "category": "Tools",
-      "checksum": "71293a7c3eb22dff1dc63ac83aea92e03f66af18ccb48bda17229d58fa1de38c",
-      "last_update": "2026-10-19 00:22:59 UTC+8",
+      "checksum": "87f8bedeea28ce9e4c8bbfcdc7b63831fcf0c87bc28af3e670dc7c5e4a2946ff",
+      "last_update": "2026-12-22 23:31:46 UTC+8",
       "source": "https://github.com/owendswang/ps5-syslang"
     },
     {
@@ -652,13 +652,13 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-13.1.53.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.53/ps5upload-13.1.53.elf",
+      "filename": "ps5upload-13.1.55.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.55/ps5upload-13.1.55.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v13.1.53",
+      "version": "v13.1.55",
       "category": "Backup",
-      "checksum": "3a8f2df82aaac969b897247846355c56414fd952f1295b057d70edff28409972",
-      "last_update": "2026-12-22 10:59:45 UTC+8",
+      "checksum": "b82f1dd7fdf88e2e8c79b74491d6b28fd95c1a468814cdcf2f31c5aab57f95bc",
+      "last_update": "2026-12-22 19:43:47 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
