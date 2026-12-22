@@ -294,7 +294,7 @@
       "description": "Minimal DNS server running on the PS5 (UDP :53). Blocks PlayStation Network + update domains by default and can redirect any domain to a LAN IP.",
       "version": "0.4",
       "category": "Network",
-      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
+      "checksum": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1",
       "last_update": "2026-08-05 02:27:26 UTC+8",
       "source": "https://github.com/drakmor/nanodns"
     },
@@ -487,13 +487,13 @@
     },
     {
       "name": "PS5 Web File Manager",
-      "filename": "web-file-mgr-v1.17.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
+      "filename": "web-file-mgr-v1.18.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
       "description": "Web-based file manager for jailbroken PS5. Serves a browser UI over HTTP so you can browse, transfer, and manage files on the console's internal storage from any device on the LAN.",
-      "version": "v1.17",
+      "version": "v1.18",
       "category": "Files",
-      "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
-      "last_update": "2026-12-17 02:42:26 UTC+8",
+      "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
+      "last_update": "2026-12-23 01:27:12 UTC+8",
       "source": "https://github.com/owendswang/ps5-web-file-manager"
     },
     {
