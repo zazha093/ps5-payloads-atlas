@@ -85,7 +85,7 @@ Same repo under multiple aliases (e.g. `LightningMods/etaHEN` and `etaHEN/etaHEN
 | **ps4mount** | `v0.8.0` | Installer | Play PS4 fake PKGs on a jailbroken PS5 straight from a USB drive, without installing them. | `2026-11-14 05:24:31 UTC+8` | [gasb07/ps4mount](https://github.com/gasb07/ps4mount) |
 | **PS5 aria2** | `v1.37.0-3` | Tools | aria2 for PS5 | `2026-10-05 22:00:24 UTC+8` | [owendswang/ps5-aria2](https://github.com/owendswang/ps5-aria2) |
 | **PS5 Console** | `6.5.1` | Files | Web-based PS5 control center combining game mounting, save management, USB controller support, FTP, fan control, and ELF management. | `2026-08-31 19:42:15 UTC+8` | [junleb/ps5console](https://github.com/junleb/ps5console) |
-| **PS5 Cooling & System Center Pro** | `v2.15.2` | Tools | Fan control, temperature monitoring and system center with a web UI. | `2026-12-20 05:25:17 UTC+8` | [strongt1me/ps5-cooling-system-center-pro](https://github.com/strongt1me/ps5-cooling-system-center-pro) |
+| **PS5 Cooling & System Center Pro** | `v2.16.0` | Tools | Fan control, temperature monitoring and system center with a web UI. | `2026-12-23 15:43:00 UTC+8` | [strongt1me/ps5-cooling-system-center-pro](https://github.com/strongt1me/ps5-cooling-system-center-pro) |
 | **PS5 File Explorer** | `v0.2.1` | Files | BFpilot-derived web file manager for browsing and managing files on a jailbroken PS5. | `2026-06-19 20:34:09 UTC+8` | [juma-sayeh/ps5-file-explorer](https://github.com/juma-sayeh/ps5-file-explorer) |
 | **PS5 Game Compressor** | `v1.1.1` | Installer | Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games | `2026-10-02 14:39:43 UTC+8` | [gcoding97/ps5-game-compressor](https://github.com/gcoding97/ps5-game-compressor) |
 | **PS5 Tailscale** | `v0.7.6` | Tools | Tailscale for jailbroken PS5: reach the console over your tailnet and stream to it with Moonlight/Sunshine (unofficial) | `2026-12-03 04:53:23 UTC+8` | [holdmysocks/ps5-tailscale](https://github.com/holdmysocks/ps5-tailscale) |
@@ -94,7 +94,7 @@ Same repo under multiple aliases (e.g. `LightningMods/etaHEN` and `etaHEN/etaHEN
 | **ps5-app-dumper** | `v2.10` | Backup | Dumps installed PS5 apps to USB or internal storage in fakepkg/folder format. Reads config from /data/ps5-app-dumper/config.ini. | `2026-10-03 09:11:22 UTC+8` | [echostretch/ps5-app-dumper](https://github.com/echostretch/ps5-app-dumper) |
 | **ps5-date-time-sync** | `v1.0.0` | Tools | Automatically restores the system date and time using public NTP servers | `2026-08-24 22:44:14 UTC+8` | [kerrdec97/ps5-date-time-sync](https://github.com/kerrdec97/ps5-date-time-sync) |
 | **ps5-disk-space-analyzer** | `v1.6.2` | Tools | Storage usage by folder, game and file; delete, move, export report | `2026-12-04 09:44:33 UTC+8` | [igorwojda/ps5-disk-space-analyzer](https://github.com/igorwojda/ps5-disk-space-analyzer) |
-| **ps5-dump-forge** | `v0.7.1` | Backup | A toolkit for working with PS5 game dumps | `2026-12-22 23:15:32 UTC+8` | [quer3q/ps5-dump-forge](https://github.com/quer3q/ps5-dump-forge) |
+| **ps5-dump-forge** | `v0.7.2` | Backup | A toolkit for working with PS5 game dumps | `2026-12-23 18:30:33 UTC+8` | [quer3q/ps5-dump-forge](https://github.com/quer3q/ps5-dump-forge) |
 | **ps5-exporter** | `v0.3.2` | Tools | Prometheus exporter for a jailbroken PS5 | `2026-12-09 16:00:34 UTC+8` | [marice/ps5-exporter](https://github.com/marice/ps5-exporter) |
 | **ps5-fan-control** | `v0.3` | Tools | Standalone PS5 fan controller with a configurable target temperature. | `2026-08-09 00:39:00 UTC+8` | [owendswang/ps5-fan-control](https://github.com/owendswang/ps5-fan-control) |
 | **ps5-homeassistant** | `v0.3.0` | Tools | Makes your PS5 a Home Assistant device over MQTT: sensors, notifications, controls | `2026-10-23 18:00:14 UTC+8` | [marice/ps5-homeassistant](https://github.com/marice/ps5-homeassistant) |
@@ -113,7 +113,7 @@ Same repo under multiple aliases (e.g. `LightningMods/etaHEN` and `etaHEN/etaHEN
 | **unrar_ps5** | `v1.4.0` | Installer | On-console archive extraction payload for 7z and RAR files, with configurable installation layouts. | `2026-06-18 22:24:15 UTC+8` | [bizkut/unrar-ps5](https://github.com/bizkut/unrar-ps5) |
 | **WebKit-Autoloader-Installer** | `v0.9.0` | Kernel | Installs WebKit Autoloader on homescreen (FW 7.00-13.60) | `2026-12-08 01:53:09 UTC+8` | [itsplk/ps5-webkit-autoloader](https://github.com/itsplk/ps5-webkit-autoloader) |
 | **websrv** | `v0.34` | Network | HTTP server on :8080 serving a homebrew launcher page. Pairs with the homebrew bundles distributed by ps5-payload-dev. | `2026-08-03 03:51:42 UTC+8` | [ps5-payload-dev/websrv](https://github.com/ps5-payload-dev/websrv) |
-| **WelcomeHubActivator** | `v1.2.0` | Tools | A PS5 ELF payload that enables the Welcome Hub. | `2026-10-24 04:08:05 UTC+8` | [ghost1372/welcomehubactivator](https://github.com/ghost1372/welcomehubactivator) |
+| **WelcomeHubActivator** | `v1.3.0` | Tools | A PS5 ELF payload that enables the Welcome Hub. | `2026-12-23 20:00:25 UTC+8` | [ghost1372/welcomehubactivator](https://github.com/ghost1372/welcomehubactivator) |
 | **zftpd** | `v1.7.1` | Files | Zero-copy FTP/HTTP server. | `2026-11-27 20:15:25 UTC+8` | [seregonwar/zftpd](https://github.com/seregonwar/zftpd) |
 <!-- PAYLOADS_END -->
 
