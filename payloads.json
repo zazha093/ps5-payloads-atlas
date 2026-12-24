@@ -201,13 +201,13 @@
     },
     {
       "name": "HearBridge PS5",
-      "filename": "HearBridge-1.5.1.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
+      "filename": "HearBridge-1.5.2.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.2/HearBridge-1.5.2.elf",
       "description": "Bluetooth A2DP audio bridge for PS5 homebrew",
-      "version": "v1.5.1",
+      "version": "v1.5.2",
       "category": "Tools",
-      "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
-      "last_update": "2026-12-21 22:48:11 UTC+8",
+      "checksum": "bd7f28fd5338e79529e4af6367b894a827794ea8005a8cd2be9876f518dcd340",
+      "last_update": "2026-12-24 23:21:51 UTC+8",
       "source": "https://github.com/x-f1reball-x/hearbridge-ps5"
     },
     {
@@ -432,13 +432,13 @@
     },
     {
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.1.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/PS5_Cooling_System_Center_v2.17.1.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.3.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/PS5_Cooling_System_Center_v2.17.3.elf",
       "description": "Fan control, temperature monitoring and system center with a web UI.",
-      "version": "v2.17.1",
+      "version": "v2.17.3",
       "category": "Tools",
-      "checksum": "bfd8126a4b215136d3d9455529e1a40581daf345b02c1e6004919fa5f8a5d760",
-      "last_update": "2026-12-24 08:25:52 UTC+8",
+      "checksum": "3b7b6d171885296fab5e08abd5ecfe6294f521956683fdd27fca09aeaea3e64b",
+      "last_update": "2026-12-24 23:05:40 UTC+8",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro"
     },
     {
@@ -652,24 +652,24 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-14.0.0.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf",
+      "filename": "ps5upload-14.0.1.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v14.0.0",
+      "version": "v14.0.1",
       "category": "Backup",
-      "checksum": "7e4d2c5f35ce043d664580af557448ed857df629391e475b083be454f498d0e0",
-      "last_update": "2026-12-24 13:54:35 UTC+8",
+      "checksum": "25f2c252198eebcd713c2d23c0a9b4ae771e9567c79091ff0fa9872d0fdb5a28",
+      "last_update": "2026-12-24 21:26:37 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
       "name": "PSWloader",
       "filename": "PSWloader.elf",
-      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.1/PSWloader.elf",
+      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.11/PSWloader.elf",
       "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
-      "version": "v1.4.1",
+      "version": "v1.4.11",
       "category": "Kernel",
-      "checksum": "96e3887d7201667f8348b8c3c8bb2c593a7ea3f444fb8c4804b32997cf257cca",
-      "last_update": "2026-12-24 09:00:43 UTC+8",
+      "checksum": "dff41a6b5b1873e7ca89ae40be20ca084e3d6114f05398aa8ea9d6e8cd5c02d1",
+      "last_update": "2026-12-24 21:42:56 UTC+8",
       "source": "https://github.com/mr-native/pswloader"
     },
     {
