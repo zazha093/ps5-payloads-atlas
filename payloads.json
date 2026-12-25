@@ -432,13 +432,13 @@
     },
     {
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.3.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/PS5_Cooling_System_Center_v2.17.3.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.4.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/PS5_Cooling_System_Center_v2.17.4.elf",
       "description": "Fan control, temperature monitoring and system center with a web UI.",
-      "version": "v2.17.3",
+      "version": "v2.17.4",
       "category": "Tools",
-      "checksum": "3b7b6d171885296fab5e08abd5ecfe6294f521956683fdd27fca09aeaea3e64b",
-      "last_update": "2026-12-24 23:05:40 UTC+8",
+      "checksum": "4904b7285d538f49f458cb71327423f0141be769f4bc3e2b7ea09cf2a55ebaf3",
+      "last_update": "2026-12-25 22:43:42 UTC+8",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro"
     },
     {
@@ -630,13 +630,13 @@
     },
     {
       "name": "ps5debug-NG",
-      "filename": "ps5debug-NG_v1.3.3.elf",
-      "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf",
+      "filename": "ps5debug-NG_v1.3.4.elf",
+      "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf",
       "description": "PS5 debugger payload — userland TCP wire-protocol server hosted inside SceShellCore.",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "category": "Network",
-      "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
-      "last_update": "2026-11-30 03:50:21 UTC+8",
+      "checksum": "befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d",
+      "last_update": "2026-12-25 22:40:23 UTC+8",
       "source": "https://github.com/pharaoh2k/ps5debug-ng"
     },
     {
@@ -652,24 +652,24 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-14.0.2.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
+      "filename": "ps5upload-14.0.3.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v14.0.2",
+      "version": "v14.0.3",
       "category": "Backup",
-      "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2",
-      "last_update": "2026-12-25 03:48:32 UTC+8",
+      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee",
+      "last_update": "2026-12-25 18:24:10 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
       "name": "PSWloader",
       "filename": "PSWloader.elf",
-      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.12/PSWloader.elf",
+      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.15/PSWloader.elf",
       "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
-      "version": "v1.4.12",
+      "version": "v1.4.15",
       "category": "Kernel",
-      "checksum": "23633381f01b6bcca6b9493757f0948291e87db83e9fd3dadf516d655d86b927",
-      "last_update": "2026-12-25 06:36:31 UTC+8",
+      "checksum": "68b81c7c3dbf4a71c230c5e6c270533e037fec9b459d3aa99e9926c43ab8f5f6",
+      "last_update": "2026-12-26 00:50:44 UTC+8",
       "source": "https://github.com/mr-native/pswloader"
     },
     {
