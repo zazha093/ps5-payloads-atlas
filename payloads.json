@@ -169,12 +169,12 @@
     {
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr.elf",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk050/garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
       "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-      "version": "v2.0.8-sdk050",
+      "version": "v2.0.8-sdk-src",
       "category": "Backup",
-      "checksum": "17019fda76c51bcd149adee92b6641d82aa4d27b039e03b90093e2d7d38bf5e4",
-      "last_update": "2026-12-25 07:11:02 UTC+8",
+      "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
+      "last_update": "2026-12-25 10:31:53 UTC+8",
       "source": "https://github.com/earthonion/garlic-savemgr"
     },
     {
@@ -201,13 +201,13 @@
     },
     {
       "name": "HearBridge PS5",
-      "filename": "HearBridge-1.5.2.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.2/HearBridge-1.5.2.elf",
+      "filename": "HearBridge-1.5.3.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.3/HearBridge-1.5.3.elf",
       "description": "Bluetooth A2DP audio bridge for PS5 homebrew",
-      "version": "v1.5.2",
+      "version": "v1.5.3",
       "category": "Tools",
-      "checksum": "bd7f28fd5338e79529e4af6367b894a827794ea8005a8cd2be9876f518dcd340",
-      "last_update": "2026-12-24 23:21:51 UTC+8",
+      "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
+      "last_update": "2026-12-25 17:28:31 UTC+8",
       "source": "https://github.com/x-f1reball-x/hearbridge-ps5"
     },
     {
