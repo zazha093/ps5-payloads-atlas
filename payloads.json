@@ -37,12 +37,12 @@
     {
       "name": "BFpilot",
       "filename": "bfpilot.elf",
-      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.2/bfpilot.elf",
       "description": "Web-based PS5 file manager serving a browser interface on port 5905 for browsing and managing console files.",
-      "version": "v0.5.1",
+      "version": "v0.5.2",
       "category": "Files",
-      "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
-      "last_update": "2026-12-22 04:58:41 UTC+8",
+      "checksum": "de742a41ce2ead97e3648345e77fcffe9860aeb9b28e6cd1102eabd5513058cf",
+      "last_update": "2026-12-27 00:33:54 UTC+8",
       "source": "https://github.com/itsblurf/bfpilot"
     },
     {
@@ -143,28 +143,6 @@
       "checksum": "e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4",
       "last_update": "2026-12-23 00:47:50 UTC+8",
       "source": "https://github.com/drakmor/ftpsrv"
-    },
-    {
-      "name": "Garlic SaveMgr for PS5",
-      "filename": "garlic-savemgr.elf",
-      "url": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/download/v2.0.2/garlic-savemgr.elf",
-      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
-      "version": "v2.0.2",
-      "category": "Backup",
-      "checksum": "",
-      "last_update": "2026-11-27 12:33:49 UTC+8",
-      "source": "https://git.etawen.dev/earthonion/garlic-savemgr"
-    },
-    {
-      "name": "Garlic Worker",
-      "filename": "garlic-worker-ps5.elf",
-      "url": "https://git.etawen.dev/earthonion/garlic-worker/releases/download/v1.6.6/garlic-worker-ps5.elf",
-      "description": "Background worker that drains the community save-decryption queue from garlicsaves.com. Handles both PS4 and PS5 saves natively. Opt-in: connects to garlicsaves.com.",
-      "version": "v1.6.6",
-      "category": "Backup",
-      "checksum": "",
-      "last_update": "2026-11-19 00:36:59 UTC+8",
-      "source": "https://git.etawen.dev/earthonion/garlic-worker"
     },
     {
       "name": "garlic-savemgr",
@@ -310,17 +288,6 @@
       "source": "https://github.com/gasb07/neoenabler"
     },
     {
-      "name": "NP Fake Signin",
-      "filename": "np-fake-signin-ps5.elf",
-      "url": "https://git.etawen.dev/earthonion/np-fake-signin/releases/download/v1.4/np-fake-signin-ps5.elf",
-      "description": "ELF payload for PS4/PS5 that fakes PSN sign-in for the foreground user by writing NP files and patching registry/ShellCore state.",
-      "version": "v1.4",
-      "category": "Tools",
-      "checksum": "",
-      "last_update": "2026-10-02 08:58:43 UTC+8",
-      "source": "https://git.etawen.dev/earthonion/np-fake-signin"
-    },
-    {
       "name": "onionHEN",
       "filename": "OnionHEN.elf",
       "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta10/OnionHEN.elf",
@@ -377,13 +344,13 @@
     },
     {
       "name": "PrefBar",
-      "filename": "Prefbar_V0.4.1.elf",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
+      "filename": "Prefbar_V0.4.2.elf",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf",
       "description": "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
-      "version": "v0.4.1",
+      "version": "v0.4.2",
       "category": "Tools",
-      "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
-      "last_update": "2026-12-25 05:44:40 UTC+8",
+      "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
+      "last_update": "2026-12-26 19:17:06 UTC+8",
       "source": "https://github.com/x1nons/prefbar"
     },
     {
@@ -432,13 +399,13 @@
     },
     {
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.4.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/PS5_Cooling_System_Center_v2.17.4.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.6.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.6/PS5_Cooling_System_Center_v2.17.6.elf",
       "description": "Fan control, temperature monitoring and system center with a web UI.",
-      "version": "v2.17.4",
+      "version": "v2.17.6",
       "category": "Tools",
-      "checksum": "4904b7285d538f49f458cb71327423f0141be769f4bc3e2b7ea09cf2a55ebaf3",
-      "last_update": "2026-12-25 22:43:42 UTC+8",
+      "checksum": "a2d6e736e3577c72bcd9c1cddf4d27783bbbb81cd29f4d979aaaaf3b45c02c09",
+      "last_update": "2026-12-26 18:17:47 UTC+8",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro"
     },
     {
@@ -652,24 +619,24 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-14.0.3.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf",
+      "filename": "ps5upload-14.0.10.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v14.0.3",
+      "version": "v14.0.10",
       "category": "Backup",
-      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee",
-      "last_update": "2026-12-25 18:24:10 UTC+8",
+      "checksum": "9d3048c8c164bdda3e18fc3e1d776f8ed5da17512f422fa9e91d1ab6f71ec08b",
+      "last_update": "2026-12-27 00:30:47 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
       "name": "PSWloader",
       "filename": "PSWloader.elf",
-      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.15/PSWloader.elf",
+      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.21/PSWloader.elf",
       "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
-      "version": "v1.4.15",
+      "version": "v1.4.21",
       "category": "Kernel",
-      "checksum": "68b81c7c3dbf4a71c230c5e6c270533e037fec9b459d3aa99e9926c43ab8f5f6",
-      "last_update": "2026-12-26 00:50:44 UTC+8",
+      "checksum": "75a22556aa0b1820f8b7c930ba12b6809b701b0e37e63d7c2ea0d072496e2708",
+      "last_update": "2026-12-27 00:12:05 UTC+8",
       "source": "https://github.com/mr-native/pswloader"
     },
     {
@@ -740,24 +707,24 @@
     },
     {
       "name": "WelcomeHubActivator",
-      "filename": "WelcomeHubActivator-v1.3.0.elf",
-      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
+      "filename": "WelcomeHubActivator-v1.4.0.elf",
+      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.4.0/WelcomeHubActivator-v1.4.0.elf",
       "description": "A PS5 ELF payload that enables the Welcome Hub.",
-      "version": "v1.3.0",
+      "version": "v1.4.0",
       "category": "Tools",
-      "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
-      "last_update": "2026-12-23 20:00:25 UTC+8",
+      "checksum": "27424ca517d3fa3de37cb54a38e1df406198b0b2b39b5d4be4c23860cc7f6720",
+      "last_update": "2026-12-26 15:43:07 UTC+8",
       "source": "https://github.com/ghost1372/welcomehubactivator"
     },
     {
       "name": "zftpd",
-      "filename": "zftpd-ps5-zhttp-v1.7.2.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
+      "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
       "description": "Zero-copy FTP/HTTP server.",
-      "version": "1.7.2",
+      "version": "v1.8.1",
       "category": "Files",
-      "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb",
-      "last_update": "2026-12-25 05:18:15 UTC+8",
+      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269",
+      "last_update": "2026-12-26 19:22:28 UTC+8",
       "source": "https://github.com/seregonwar/zftpd"
     }
   ],
@@ -768,6 +735,18 @@
     },
     {
       "url": "https://git.earthonion.com/soniciso/sonicloader",
+      "reason": "no release with .elf/.bin asset, or repo unreachable"
+    },
+    {
+      "url": "https://git.etawen.dev/earthonion/garlic-savemgr",
+      "reason": "no release with .elf/.bin asset, or repo unreachable"
+    },
+    {
+      "url": "https://git.etawen.dev/earthonion/garlic-worker",
+      "reason": "no release with .elf/.bin asset, or repo unreachable"
+    },
+    {
+      "url": "https://git.etawen.dev/earthonion/np-fake-signin",
       "reason": "no release with .elf/.bin asset, or repo unreachable"
     },
     {
