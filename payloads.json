@@ -59,12 +59,12 @@
     {
       "name": "CheatRunner",
       "filename": "CheatRunner.elf",
-      "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
+      "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf",
       "description": "Loads and applies game cheats on the PS5. Send it like any other payload, then browse and toggle cheats for supported titles on the console.",
-      "version": "v0.18.1",
+      "version": "v0.18.2",
       "category": "Tools",
-      "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
-      "last_update": "2026-11-04 04:12:18 UTC+8",
+      "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
+      "last_update": "2026-12-27 10:07:54 UTC+8",
       "source": "https://github.com/notmaj0r/cheatrunner"
     },
     {
@@ -143,6 +143,28 @@
       "checksum": "e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4",
       "last_update": "2026-12-23 00:47:50 UTC+8",
       "source": "https://github.com/drakmor/ftpsrv"
+    },
+    {
+      "name": "Garlic SaveMgr for PS5",
+      "filename": "garlic-savemgr.elf",
+      "url": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/download/v2.0.2/garlic-savemgr.elf",
+      "description": "PS5 save decrypt/encrypt/browse with embedded web UI.",
+      "version": "v2.0.2",
+      "category": "Backup",
+      "checksum": "",
+      "last_update": "2026-11-27 12:33:49 UTC+8",
+      "source": "https://git.etawen.dev/earthonion/garlic-savemgr"
+    },
+    {
+      "name": "Garlic Worker",
+      "filename": "garlic-worker-ps5.elf",
+      "url": "https://git.etawen.dev/earthonion/garlic-worker/releases/download/v1.6.6/garlic-worker-ps5.elf",
+      "description": "Background worker that drains the community save-decryption queue from garlicsaves.com. Handles both PS4 and PS5 saves natively. Opt-in: connects to garlicsaves.com.",
+      "version": "v1.6.6",
+      "category": "Backup",
+      "checksum": "",
+      "last_update": "2026-11-19 00:36:59 UTC+8",
+      "source": "https://git.etawen.dev/earthonion/garlic-worker"
     },
     {
       "name": "garlic-savemgr",
@@ -224,12 +246,12 @@
     {
       "name": "kstuff-ng",
       "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
       "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
-      "version": "v1.05",
+      "version": "v1.06",
       "category": "Kernel",
-      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
-      "last_update": "2026-12-16 15:09:44 UTC+8",
+      "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
+      "last_update": "2026-12-27 06:21:05 UTC+8",
       "source": "https://github.com/echostretch/kstuff-ng"
     },
     {
@@ -286,6 +308,17 @@
       "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
       "last_update": "2026-12-08 13:39:14 UTC+8",
       "source": "https://github.com/gasb07/neoenabler"
+    },
+    {
+      "name": "NP Fake Signin",
+      "filename": "np-fake-signin-ps5.elf",
+      "url": "https://git.etawen.dev/earthonion/np-fake-signin/releases/download/v1.4/np-fake-signin-ps5.elf",
+      "description": "ELF payload for PS4/PS5 that fakes PSN sign-in for the foreground user by writing NP files and patching registry/ShellCore state.",
+      "version": "v1.4",
+      "category": "Tools",
+      "checksum": "",
+      "last_update": "2026-10-02 08:58:43 UTC+8",
+      "source": "https://git.etawen.dev/earthonion/np-fake-signin"
     },
     {
       "name": "onionHEN",
@@ -718,13 +751,13 @@
     },
     {
       "name": "zftpd",
-      "filename": "zftpd-ps5-zhttp-v1.9.0-beta.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
+      "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
       "description": "Zero-copy FTP/HTTP server.",
-      "version": "v1.9.0-beta",
+      "version": "v1.8.1",
       "category": "Files",
-      "checksum": "902f46a9593dcd3ed3b2531ef192dc03b1d2aef8d810b68f424ba43104742382",
-      "last_update": "2026-12-26 20:17:37 UTC+8",
+      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269",
+      "last_update": "2026-12-26 19:22:28 UTC+8",
       "source": "https://github.com/seregonwar/zftpd"
     }
   ],
@@ -735,18 +768,6 @@
     },
     {
       "url": "https://git.earthonion.com/soniciso/sonicloader",
-      "reason": "no release with .elf/.bin asset, or repo unreachable"
-    },
-    {
-      "url": "https://git.etawen.dev/earthonion/garlic-savemgr",
-      "reason": "no release with .elf/.bin asset, or repo unreachable"
-    },
-    {
-      "url": "https://git.etawen.dev/earthonion/garlic-worker",
-      "reason": "no release with .elf/.bin asset, or repo unreachable"
-    },
-    {
-      "url": "https://git.etawen.dev/earthonion/np-fake-signin",
       "reason": "no release with .elf/.bin asset, or repo unreachable"
     },
     {
