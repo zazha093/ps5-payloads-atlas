@@ -102,13 +102,13 @@
     },
     {
       "name": "etaHEN",
-      "filename": "etaHEN-2.5B.bin",
-      "url": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin",
+      "filename": "etaHEN-3.0B.elf",
+      "url": "https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf",
       "description": "AIO HEN payload",
-      "version": "2.5B",
+      "version": "3.0B",
       "category": "Tools",
-      "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
-      "last_update": "2025-12-25 13:31:40 UTC+8",
+      "checksum": "30494fec48ce597016ee6b5dfb1d325d55aab5e0b93d0aa7d186a8a19923010d",
+      "last_update": "2027-01-01 01:48:37 UTC+8",
       "source": "https://github.com/etahen/etahen"
     },
     {
@@ -399,13 +399,13 @@
     },
     {
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.7.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/PS5_Cooling_System_Center_v2.17.7.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.8.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/PS5_Cooling_System_Center_v2.17.8.elf",
       "description": "Fan control, temperature monitoring and system center with a web UI.",
-      "version": "v2.17.7",
+      "version": "v2.17.8",
       "category": "Tools",
-      "checksum": "346f4ee502cb86d7fb9f395813186649227e166b855b54689126976a0b4b9e60",
-      "last_update": "2026-12-29 06:51:40 UTC+8",
+      "checksum": "88252b2ea7780bc3548e4822ba0de54ef1876a64f6f7c7f3b5ac4ecf3983fa27",
+      "last_update": "2026-12-31 22:51:58 UTC+8",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro"
     },
     {
@@ -619,24 +619,24 @@
     },
     {
       "name": "PS5upload",
-      "filename": "ps5upload-14.0.21.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
+      "filename": "ps5upload-14.0.22.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.22/ps5upload-14.0.22.elf",
       "description": "Integrated PS5 file, mount, save-management, monitoring, and remote package-install payload with a companion desktop client.",
-      "version": "v14.0.21",
+      "version": "v14.0.22",
       "category": "Backup",
-      "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
-      "last_update": "2026-12-31 12:07:58 UTC+8",
+      "checksum": "f86e3c8f85964f105003bba343457b43890cb2ed99760a65c52ebf49049a49cb",
+      "last_update": "2027-01-01 04:11:21 UTC+8",
       "source": "https://github.com/phantomptr/ps5upload"
     },
     {
       "name": "PSWloader",
       "filename": "PSWloader.elf",
-      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.22/PSWloader.elf",
+      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.4/PSWloader.elf",
       "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
-      "version": "v1.4.22",
+      "version": "v1.4.4",
       "category": "Kernel",
-      "checksum": "c42aed850f0d9af3c0dfb6fd0c4dd814d8f2018b55a68548a18f6df4301e334f",
-      "last_update": "2026-12-27 03:26:56 UTC+8",
+      "checksum": "86d89ba5c9e125020a0dc596cd27b4ad00f05a6ceac1ae2c8bf54f33808471e2",
+      "last_update": "2027-01-01 00:12:05 UTC+8",
       "source": "https://github.com/mr-native/pswloader"
     },
     {
